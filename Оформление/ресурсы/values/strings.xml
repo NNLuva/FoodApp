@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Мульти</string>
+    <string name="user_name">Нелли</string>
+    <string name="greeting">Добрый вечер</string>
+    <string name="exit">Выйти</string>
+    <string name="erase">Удалить цифру</string>
+    <string name="wrong">Неверный PIN</string>
+    <string name="add">Добавить виджет</string>
+    <string name="settings">Настроить</string>
+    <string name="done">Готово</string>
+    <string name="banner_text">PNG</string>
+    <string name="hide">Скрыть значение</string>
+    <string name="notifications">Уведомления</string>
+    <string name="empty_notifications">Уведомлений пока нет</string>
+    <string name="widgets">Виджеты</string>
+    <string name="widget_name">Виджет %1$d</string>
+    <string name="wide_name">Широкий виджет</string>
+    <string name="logo">Заставка</string>
+    <string name="loading">Загрузка</string>
+    <string name="more">Действия с карточкой</string>
+    <string name="tab_1">Мария</string>
+    <string name="tab_2">Верхняя строка 2</string>
+    <string name="tab_3">Верхняя строка 3</string>
+    <string name="tab_4">Верхняя строка 4</string>
+    <string name="card_1_title">Супер мега крутое мясо · 0588</string>
+    <string name="card_1_badge">Мясо</string>
+    <string name="card_1_value">1078.01 ₽</string>
+    <string name="card_1_left">Отправить</string>
+    <string name="card_1_right">Пополнить мясо</string>
+    <string name="card_2_title">Строка 10</string>
+    <string name="card_2_badge">Строка 11</string>
+    <string name="card_2_value">Строка 12</string>
+    <string name="card_2_left">Строка 13</string>
+    <string name="card_2_right">Строка 14</string>
+    <string name="chip_1">Открыть продукт</string>
+    <string name="chip_2">Новое</string>
+    <string name="chip_3">ОплааааОООО</string>
+    <string name="search">Поиск</string>
+    <string-array name="bottom_sections">
+        <item>Главный</item><item>Платежи</item><item>Для меня</item><item>История</item><item>Помощь</item>
+    </string-array>
+    <string name="greeting_morning">Доброе утро</string>
+    <string name="greeting_day">Добрый день</string>
+    <string name="greeting_night">Доброй ночи</string>
+</resources>

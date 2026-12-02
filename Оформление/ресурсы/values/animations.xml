@@ -1,0 +1,49 @@
+<resources>
+    <integer name="island_slide_ms">225</integer>
+    <integer name="plus_period_ms">5200</integer>
+    <!-- Длительности в миллисекундах. Ноль пропускает этап. -->
+    <!-- Первый тёмный экран -->
+    <integer name="start_hold_ms">10</integer>
+    <!-- Серая заставка с PNG -->
+    <integer name="logo_hold_ms">900</integer>
+    <!-- Увеличение и возврат точки при вводе цифры -->
+    <integer name="digit_pulse_ms">240</integer>
+    <!-- Пауза после отклика четвёртой точки -->
+    <integer name="before_blue_pulse_ms">35</integer>
+    <!-- Общая синяя пульсация -->
+    <integer name="blue_pulse_ms">760</integer>
+    <!-- Общая зелёная пульсация -->
+    <integer name="green_pulse_ms">820</integer>
+    <!-- Пауза с зелёными точками перед колесом -->
+    <integer name="success_hold_ms">470</integer>
+    <!-- Показ синего кольца 1470 -->
+    <integer name="loading_visible_ms">14</integer>
+    <!-- Один оборот кольца 1280 -->
+    <integer name="ring_turn_ms">12</integer>
+    <!-- Один проход блика по каркасам -->
+    <integer name="shimmer_cycle_ms">780</integer>
+    <!-- Пауза от появления верхней строки до начала заливки выбранной плашки -->
+    <integer name="tab_fill_delay_ms">125</integer>
+    <!-- Заливка плашки слева направо -->
+    <integer name="tab_fill_ms">155</integer>
+    <!-- Подъём панели баннеров от нижнего края сразу после заливки -->
+    <integer name="sheet_rise_ms">590</integer>
+    <!-- Плавный спуск шторки после мгновенного смещения нижних плашек -->
+    <integer name="indicator_shift_ms">310</integer>
+    <!-- Пауза между свайпом и движением шторки -->
+    <integer name="sheet_gesture_delay_ms">85</integer>
+    <!-- Единое движение края шторки до верха экрана и обратно -->
+    <integer name="sheet_snap_ms">380</integer>
+    <!-- От первого кадра главной до одновременного появления строки и каркаса баннера -->
+    <integer name="home_icon_fill_ms">225</integer>
+    <!-- Опускание кнопки поиска к нижнему бару -->
+    <integer name="search_settle_ms">300</integer>
+    <!-- Загрузка PNG на шторке после смещения во второе положение -->
+    <integer name="widget_images_ms">380</integer>
+    <!-- Пауза после PNG до замены мерцающей нижней строки -->
+    <integer name="lower_row_wait_ms">130</integer>
+    <!-- Перемещение плашки выделения между вкладками острова -->
+    <integer name="section_slide_ms">210</integer>
+    <!-- Пауза после падения плашек до начала спуска в положение 2 -->
+    <integer name="sheet_settle_pause_ms">35</integer>
+</resources>

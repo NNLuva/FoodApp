@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' version '9.5.1' }
+android {
+    namespace 'ru.foodapp.mobile'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'ru.foodapp.mobile'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+    }
+    sourceSets.main.res.srcDirs += rootProject.file('Оформление/ресурсы')
+    sourceSets.main.res.srcDirs += rootProject.file('Оформление/Экраны разделов')
+}

@@ -1,0 +1,15 @@
+<resources>
+    <!-- Отступы с каждой стороны, в единицах сетки шириной 384. -->
+    <integer name="tab_pad_x">13</integer>
+    <integer name="selection_pad_x">19</integer>
+    <integer name="selection_pad_y">4</integer>
+    <integer name="tab_pad_y">8</integer>
+    <integer name="badge_pad_x">7</integer>
+    <integer name="badge_pad_y">3</integer>
+    <integer name="chip_pad_y">11</integer>
+    <integer name="icon_pill_pad_y">11</integer>
+    <integer name="action_pad_x">25</integer>
+    <integer name="action_pad_y">10</integer>
+    <integer name="banner_footer">134</integer>
+    <color name="cashback_purple">#A02BD4</color>
+</resources>

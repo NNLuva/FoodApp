@@ -1,0 +1,31 @@
+<resources>
+    <color name="widget_caption_gray">#9C9CA2</color>
+    <color name="widget_caption_blue">#7BA0FF</color>
+    <color name="start">#0E0F0F</color>
+    <color name="entry">#1C1D1F</color>
+    <color name="home">#0B0B0C</color>
+    <color name="card">#1C1D1F</color>
+    <color name="button">#27282A</color>
+    <color name="chip">#19191A</color>
+    <color name="panel_top">#24262B</color>
+    <color name="panel_bottom">#2F3238</color>
+    <color name="handle">#383A40</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#9D9DA3</color>
+    <color name="dot">#2D2E30</color>
+    <color name="accent">#2D60EF</color>
+    <color name="orange">#FF7713</color>
+    <color name="pink">#EE347D</color>
+    <color name="thumb">#494F5D</color>
+    <color name="badge_blue">#809FFF</color>
+    <color name="notice">#FF5654</color>
+    <color name="banner_blue">#0066CC</color>
+    <color name="pin_success">#339D62</color>
+    <color name="skeleton">#2E3032</color>
+    <!-- Затемнение главного экрана при раскрытой шторке (#AARRGGBB) -->
+    <color name="sheet_scrim">#99000000</color>
+    <color name="nav_bar">#49494E</color>
+    <color name="nav_selected">#333337</color>
+    <color name="nav_active">#84A3FF</color>
+    <color name="search_outline">#BFC0C4</color>
+</resources>

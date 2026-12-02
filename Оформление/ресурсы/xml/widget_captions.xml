@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Координаты и размеры полос в пикселях макета шириной 1440, от угла своего PNG. -->
+<captions>
+    <!-- widget_1.png -->
+    <widget number="1">
+        <!-- 1: при подъёме шторки. 2: категории, включая финальный загнутый угол. -->
+        <line stage="1" text="Кэшбэк" x="60" y="74" width="250" height="53" color="@color/white" />
+        <line stage="1" pill="badge" text="и акции" x="325" y="63" color="@color/white" />
+        <line stage="1" text="копите баллы" x="62" y="372" width="290" height="38" color="@color/muted" />
+        <line stage="1" text="за покупки" x="62" y="440" width="230" height="37" color="@color/muted" />
+        <line stage="2" text="Кэшбэк" x="60" y="74" width="250" height="53" color="@color/white" />
+        <line stage="2" pill="badge" text="и акции" x="60" y="151" color="@color/white" />
+        <line stage="2" pill="action" text="Выбрать" secondLine="категории" x="60" y="262" color="@color/white" />
+    </widget>
+    <!-- widget_2.png -->
+    <widget number="2">
+        <line text="Строка 1" x="90" y="447" width="460" height="43" color="@color/white" centered="true" />
+    </widget>
+    <!-- widget_3.png -->
+    <widget number="3">
+        <line text="Строка 2" x="64" y="72" width="337" height="37" color="@color/white" />
+        <line text="Строка 3" x="64" y="153" width="217" height="50" color="@color/white" />
+        <line text="Строка 4" x="101" y="441" width="124" height="32" color="@color/white" />
+    </widget>
+    <!-- widget_4.png -->
+    <widget number="4">
+        <line text="Строка 5" x="64" y="71" width="441" height="38" color="@color/white" />
+        <line text="Строка 6" x="64" y="153" width="217" height="50" color="@color/white" />
+    </widget>
+    <!-- widget_5.png -->
+    <widget number="5">
+        <line text="Строка 7" x="58" y="68" width="179" height="51" color="@color/white" />
+        <line text="Строка 8" x="58" y="166" width="303" height="35" color="@color/white" />
+        <line text="Строка 9" x="57" y="262" width="145" height="32" color="@color/widget_caption_gray" />
+        <line text="Строка 10" x="214" y="261" width="284" height="33" color="@color/widget_caption_blue" />
+        <line text="Строка 11" x="176" y="433" width="327" height="33" color="@color/white" centered="true" />
+    </widget>
+    <!-- widget_6.png -->
+    <widget number="6">
+        <line text="Строка 12" x="65" y="76" width="385" height="49" color="@color/white" />
+        <line text="Строка 13" x="65" y="169" width="252" height="38" color="@color/widget_caption_gray" />
+        <line text="Строка 14" x="65" y="240" width="295" height="28" color="@color/widget_caption_gray" />
+        <line text="Строка 15" x="65" y="444" width="268" height="42" color="@color/widget_caption_blue" />
+    </widget>
+    <!-- Широкая плитка (widget_wide.png) -->
+    <widget number="7">
+        <line text="Строка 16" x="64" y="91" width="411" height="50" color="@color/white" />
+        <line text="Строка 17" x="537" y="91" width="515" height="49" color="@color/widget_caption_gray" />
+        <line text="Строка 18" x="65" y="229" width="568" height="38" color="@color/widget_caption_gray" />
+        <line text="Строка 19" x="63" y="777" width="270" height="46" color="@color/widget_caption_blue" />
+    </widget>
+</captions>

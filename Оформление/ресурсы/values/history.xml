@@ -1,0 +1,23 @@
+<resources>
+    <string name="history_title">История</string>
+    <string name="history_profile">Профиль</string>
+    <string name="history_analytics">Аналитика</string>
+    <string name="history_expenses">Расходы</string>
+    <string name="history_income">Доходы</string>
+    <string name="history_orders">Все заказы</string>
+    <string name="history_filters">Фильтры</string>
+    <string name="history_today">Сегодня</string>
+    <string name="history_yesterday">Вчера</string>
+    <!-- Демонстрационные группы. Смещение в днях от сегодняшней даты, затем строки заказов. -->
+    <array name="history_days"><item>@array/history_day_0</item><item>@array/history_day_1</item></array>
+    <string-array name="history_day_0">
+        <item>0</item>
+        <item>Заказ продуктов|Доставка|−120 Б|sky</item>
+        <item>Заказ еды|В обработке|+40 Б|pending</item>
+    </string-array>
+    <string-array name="history_day_1">
+        <item>1</item>
+        <item>Бонусы за заказ|Начисление|+60 Б|yellow</item>
+        <item>Заказ еды|Доставка|−80 Б|blue</item>
+    </string-array>
+</resources>
